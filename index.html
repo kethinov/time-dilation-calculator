@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Time dilation calculator</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-forms@5.3.8/dist/semantic-forms.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/semantic-forms@5.3.8/dist/semantic-forms.js" defer></script>
   <style>
@@ -40,7 +41,7 @@
         </div>
         <div>
           <dt><label for="spaceship_time">Time spent traveling</label></dt>
-          <dd><input type="number" id="spaceship_time" name="spaceship_time" step=".01" value="43" placeholder="e.g. 43">
+          <dd><input type="number" id="spaceship_time" name="spaceship_time" min="0" step="any" value="43" placeholder="e.g. 43">
           <label for="spaceship_time">Time as measured aboard the spacecraft.</label></dd>
         </div>
         <div>
@@ -49,17 +50,17 @@
             <option value="Hours">Hours</option>
             <option value="Days" selected>Days</option>
             <option value="Months">Months (simplified as 30 days)</option>
-            <option value="Years">Years</option>
+            <option value="Years">Years (365.25 days)</option>
           </select></dd>
         </div>
         <div class="velocityField">
           <dt><label for="spaceship_speed">% light speed</label></dt>
-          <dd><input type="number" id="spaceship_speed" name="spaceship_speed" min="0" max="99.999999999" step=".0000000001" value="37" placeholder="e.g. 37">
+          <dd><input type="number" id="spaceship_speed" name="spaceship_speed" min="0" max="100" step="any" value="37" placeholder="e.g. 37">
           <label for="spaceship_speed">Percentage of the speed of light the spacecraft traveled.</label></dd>
         </div>
         <div class="accelField">
           <dt><label for="spaceship_accel">Acceleration (g)</label></dt>
-          <dd><input type="number" id="spaceship_accel" name="spaceship_accel" min="0" step=".01" value="1" placeholder="e.g. 1">
+          <dd><input type="number" id="spaceship_accel" name="spaceship_accel" min="0" step="any" value="1" placeholder="e.g. 1">
           <label for="spaceship_accel">Thrust felt aboard the spacecraft, in Earth gravities. 1 g is the surface gravity of Earth.</label></dd>
         </div>
       </dl>

@@ -1,12 +1,42 @@
 {
   "name": "time-dilation-calculator",
-  "version": "1.0.0",
   "description": "Calculate how much extra time passes on Earth if you fly a spaceship at relativistic speeds.",
+  "version": "1.0.1",
+  "private": true,
   "author": "Eric Newport <kethinov@gmail.com>",
-  "repository": "github:kethinov/time-dilation-calculator",
+  "contributors": [
+    {
+      "name": "Contributors",
+      "url": "https://github.com/kethinov/time-dilation-calculator/graphs/contributors"
+    }
+  ],
+  "license": "CC-BY-4.0",
   "homepage": "https://kethinov.github.io/time-dilation-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kethinov/time-dilation-calculator.git"
+  },
+  "funding": "https://www.paypal.com/paypalme/newport",
+  "keywords": [
+    "time dilation",
+    "relativity",
+    "special relativity",
+    "lorentz factor",
+    "physics",
+    "calculator",
+    "spaceship",
+    "space travel",
+    "science fiction"
+  ],
+  "main": "calculator.js",
   "files": [
     "index.html",
     "calculator.js"
-  ]
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
 }

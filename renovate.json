@@ -16,5 +16,14 @@
       "matchSourceUrls": ["https://github.com/rooseveltframework/**"],
       "minimumReleaseAge": "0 days"
     }
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "semantic-forms is loaded from jsDelivr in index.html rather than installed, so read its version out of the CDN URLs",
+      "managerFilePatterns": ["/(^|/)index\\.html$/"],
+      "matchStrings": ["https://cdn\\.jsdelivr\\.net/npm/(?<depName>[a-z0-9-]+)@(?<currentValue>\\d+\\.\\d+\\.\\d+)/"],
+      "datasourceTemplate": "npm"
+    }
   ]
 }
